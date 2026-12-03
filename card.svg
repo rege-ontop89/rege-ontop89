@@ -45,7 +45,7 @@
   <line x1="70" y1="314" x2="290" y2="314" stroke="#2f2104" stroke-opacity="0.35"/>
   <line x1="180" y1="330" x2="180" y2="418" stroke="#2f2104" stroke-opacity="0.35"/>
   
-    <text x="112" y="356" text-anchor="end" class="val">96</text>
+    <text x="112" y="356" text-anchor="end" class="val">95</text>
     <text x="120" y="356" class="lbl">PAC</text>
     <text x="236" y="356" text-anchor="end" class="val">83</text>
     <text x="244" y="356" class="lbl">DRI</text>
